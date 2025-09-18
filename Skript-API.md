@@ -10,6 +10,6 @@ Effects:
 Examples:
 ```vb
 set {_list::*} to schemflow schematics
-fetch schemflow schematic "lobby" to "plugins/Skript/schematics"
+fetch schemflow schematic "lobby" to "plugins/FlowStack/schematics"
 paste schemflow schematic "lobby" at location of player
 ```
