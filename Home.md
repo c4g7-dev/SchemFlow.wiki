@@ -21,14 +21,15 @@ It supports WorldEdit or FAWE (you only need one) and optional Skript integratio
 1. Download the latest jar from Releases
 2. Drop `SchemFlow-<version>-all.jar` into `plugins/`
 3. Install WorldEdit OR FAWE (Skript optional)
-4. Start once to generate `plugins/Skyd.Flow/config.yml`
+4. Start once to generate `plugins/SchemFlow/config.yml`
 5. Configure S3/MinIO settings (`endpoint`, `accessKey`, `secretKey`, `bucket`)
 
 Useful commands:
 - `/SchemFlow help` — overview
 - `/SchemFlow list` — list available bundles
 - `/SchemFlow upload <id> [-e] [-a] [-b]` — export + upload
-- `/SchemFlow paste <name> [-e] [-a] [-b]` — paste at player
+- `/SchemFlow paste [group:]name [-e] [-a] [-b]` — paste at player
+- `/SchemFlow fetch [group:]name [destDir]` — download to disk
 
 ### Requirements
 - Minecraft 1.21+

@@ -2,12 +2,12 @@
 
 - `/SchemFlow help`
 - `/SchemFlow list`
-- `/SchemFlow fetch <name> [destDir] [-group <name>]`
+- `/SchemFlow fetch [group:]name [destDir]`
 - `/SchemFlow pos1`
 - `/SchemFlow pos2`
 - `/SchemFlow upload <id> [-e] [-a] [-b] [-group <name>]`
-- `/SchemFlow paste <name> [-e] [-a] [-b] [-group <name>]`
-- `/SchemFlow delete <name>`
+- `/SchemFlow paste [group:]name [-e] [-a] [-b]`
+- `/SchemFlow delete [group:]name`
 - `/SchemFlow cache`
 - `/SchemFlow reload`
 - `/SchemFlow provision <world>`
@@ -18,7 +18,7 @@ Flags:
 - `-e`: entities
 - `-a`: ignore air
 - `-b`: biomes
-- `-group <name>`: use a named group for storage
+- `-group <name>`: use a named group for storage (upload only)
 
 ## Permissions
 
