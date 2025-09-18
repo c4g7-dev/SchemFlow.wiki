@@ -1,6 +1,6 @@
 # Configuration
 
-File: `plugins/Skyd.Flow/config.yml`
+File: `plugins/SchemFlow/config.yml`
 
 Keys:
 - `endpoint`: S3 endpoint host:port or URL
@@ -9,9 +9,15 @@ Keys:
 - `bucket`: bucket name
 - `extension`: default `schm`
 - `downloadDir`: local target for downloads
+- `storage.rootDir`: S3 prefix root (default `FlowSuite/SchemFlow`)
+- `storage.defaultGroup`: default group name (default `default`)
 - `autoListOnStart`: log a single summary line
 - `fetchOnStart`: optional schematic to fetch
 - `cacheRefreshSeconds`: periodic cache refresh (0=off)
 - `provisionOnStartup`: enable provisioning system
+
+Storage Hierarchy:
+- `storage.rootDir`: root folder prefix within S3 bucket (default `FlowSuite/SchemFlow`)
+- `storage.defaultGroup`: name used when `-group` is not specified (default `default`)
 
 See World Provisioning for the `worlds:` section schema.

@@ -2,20 +2,23 @@
 
 - `/SchemFlow help`
 - `/SchemFlow list`
-- `/SchemFlow fetch <name> [destDir]`
+- `/SchemFlow fetch <name> [destDir] [-group <name>]`
 - `/SchemFlow pos1`
 - `/SchemFlow pos2`
-- `/SchemFlow upload <id> [-e] [-a] [-b]`
-- `/SchemFlow paste <name> [-e] [-a] [-b]`
+- `/SchemFlow upload <id> [-e] [-a] [-b] [-group <name>]`
+- `/SchemFlow paste <name> [-e] [-a] [-b] [-group <name>]`
 - `/SchemFlow delete <name>`
 - `/SchemFlow cache`
 - `/SchemFlow reload`
 - `/SchemFlow provision <world>`
+- `/SchemFlow groups`
+- `/SchemFlow group create <name>`
 
 Flags:
 - `-e`: entities
 - `-a`: ignore air
 - `-b`: biomes
+- `-group <name>`: use a named group for storage
 
 ## Permissions
 
@@ -31,3 +34,5 @@ Flags:
 - `schemflow.cache` — Refresh cache (op)
 - `schemflow.reload` — Reload config (op)
 - `schemflow.provision` — Provision world (op)
+- `schemflow.groups` — List groups (op)
+- `schemflow.group.create` — Create group (op)
