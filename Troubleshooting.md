@@ -12,4 +12,6 @@
 
 ## Paste/upload fails
 - Verify bucket and permissions
-- Check `.schm` bundle contains a `.schem`
+- Ensure the schematic file ends with the configured extension (`.schem` / `.schematic`)
+- Confirm object exists at expected key: `<rootDir>/SF_<group>/<name>.<ext>`
+- Check console for WorldEdit format detection errors

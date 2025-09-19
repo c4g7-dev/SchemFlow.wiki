@@ -7,7 +7,7 @@ Keys:
 - `secure`: true/false for HTTPS
 - `accessKey` / `secretKey`: credentials
 - `bucket`: bucket name
-- `extension`: default `schm`
+- `extension`: schematic file extension (`schem` or `schematic`), default `schem`
 - `downloadDir`: local target for downloads
 - `storage.rootDir`: S3 prefix root (default `FlowStack/SchemFlow`)
 - `storage.defaultGroup`: default group name (default `default`)
@@ -23,6 +23,7 @@ Storage Hierarchy:
 Notes:
 - `list` shows schematics grouped by group.
 - `paste`/`fetch`/`delete` accept `group:name` syntax (e.g., `nature:mountain1`).
-- `upload` continues to use `-group <name>`.
+- `upload` uses `-group <name>` to target a group.
+- Only native WorldEdit formats stored; legacy `.schm` bundle extraction removed.
 
 See World Provisioning for the `worlds:` section schema.

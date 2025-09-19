@@ -10,6 +10,7 @@ Get started with the links below:
 - [Build & Release](Build-and-Release)
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
+ - [Migration](Migration)
 
 SchemFlow is a Paper/Purpur plugin for high-performance schematic workflows using S3/MinIO storage.
 It supports WorldEdit or FAWE (you only need one) and optional Skript integration.
@@ -26,10 +27,15 @@ It supports WorldEdit or FAWE (you only need one) and optional Skript integratio
 
 Useful commands:
 - `/SchemFlow help` — overview
-- `/SchemFlow list` — list available bundles
+- `/SchemFlow list` — list available schematics (grouped)
 - `/SchemFlow upload <id> [-e] [-a] [-b]` — export + upload
 - `/SchemFlow paste [group:]name [-e] [-a] [-b]` — paste at player
 - `/SchemFlow fetch [group:]name [destDir]` — download to disk
+- `/SchemFlow restore <name> [-group <dest>]` — restore from trash
+- `/SchemFlow trash clear --confirm` — permanently clear trash
+- `/SchemFlow undo` / `/SchemFlow redo` — delete undo/redo or delegate to WorldEdit history
+
+Ephemeral cache: Paste uses `plugins/SchemFlow/work/cache/` (purged on enable/reload/disable). Use `/SchemFlow fetch` for a persistent file.
 
 ### Requirements
 - Minecraft 1.21+

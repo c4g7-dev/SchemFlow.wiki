@@ -12,5 +12,5 @@
 2. Place the jar into your server `plugins/` folder.
 3. Install WorldEdit or FAWE (and Skript if you want Skript features).
 4. Start the server once to generate config files.
-5. Configure S3/MinIO credentials in `plugins/Skyd.Flow/config.yml`.
-6. Restart the server.
+5. Configure S3/MinIO credentials in `plugins/SchemFlow/config.yml` (set `endpoint`, `accessKey`, `secretKey`, `bucket`, and optionally `extension: schem` or `schematic`).
+6. Restart or use `/SchemFlow reload` after saving.
